@@ -1,16 +1,20 @@
 # BEST KIND — A Little Piece of Home
 
-Interactive web edition of Summer Scott’s editorial magazine *Best Kind* (A Little Piece of Home), Vol. 1 / 2026.
+Interactive web edition of Summer Scott’s editorial magazine, rebuilt to match the print spreads.
 
-## Preview locally
+**Live:** https://summerjkscott.github.io/best-kind/
+
+## Local preview
 
 ```bash
 cd ~/Desktop/best-kind
 python3 -m http.server 8080
 ```
 
-Open [http://localhost:8080](http://localhost:8080).
+Open http://localhost:8080
 
-## Live site
+## Notes
 
-https://summerjkscott.github.io/best-kind/
+- Print PDF is the source of truth for layout, type, colour, and copy.
+- Adobe Fonts kit (Baskerville, ITC American Typewriter, Clother Black) can be pasted into each page `<head>` when available; the site currently uses system stacks that match those faces on macOS.
+- `noindex` is set while this remains a class project.
