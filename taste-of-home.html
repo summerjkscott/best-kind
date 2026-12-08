@@ -1,0 +1,145 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>A Taste of Home — BEST KIND</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Libre+Baskerville:ital,wght@0,400;0,700;1,400&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="css/styles.css" />
+  </head>
+  <body>
+    <header class="site-header">
+      <a class="masthead" href="index.html">BEST KIND</a>
+      <nav class="header-nav" aria-label="Primary">
+        <a href="contents.html">Contents</a>
+        <a href="introduction.html">Introduction</a>
+        <a href="traditions.html">Traditions</a>
+        <a href="taste-of-home.html" aria-current="page">Taste of Home</a>
+        <a href="life-on-the-rock.html">Life on The Rock</a>
+        <a href="colophon.html">Colophon</a>
+      </nav>
+    </header>
+
+    <span class="running-title" aria-hidden="true">A Little Piece of Home</span>
+
+    <main class="page">
+      <header class="chapter-hero">
+        <p class="chapter-num" aria-hidden="true">2</p>
+        <h1 class="chapter-title">A Taste of Home</h1>
+      </header>
+
+      <p class="lede">
+        Some of our favourite memories are made in the kitchen. Food is one of the
+        strongest connections people have to their culture. In Newfoundland, traditional
+        recipes reflect the province’s history, local ingredients, and family traditions.
+        Many dishes have been passed down through generations, with recipes changing
+        slightly from one household to another.
+      </p>
+
+      <section class="section-block">
+        <div>
+          <div class="photo-grid" aria-label="Touton photographs">
+            <button type="button" data-lightbox>
+              <img src="assets/touton-1.jpg" alt="Child smiling in a kitchen" />
+            </button>
+            <button type="button" data-lightbox>
+              <img src="assets/touton-2.jpg" alt="Kitchen interior detail" />
+            </button>
+            <button type="button" data-lightbox>
+              <img src="assets/touton-3.jpg" alt="Child smiling at the camera" />
+            </button>
+            <button type="button" data-lightbox>
+              <img src="assets/touton-4.jpg" alt="Child’s hands on a counter" />
+            </button>
+            <button type="button" data-lightbox data-letter-target="S">
+              <img src="assets/touton-5.jpg" alt="Touton shaped like the letter S" />
+            </button>
+            <button type="button" data-lightbox data-letter-target="D">
+              <img src="assets/touton-6.jpg" alt="Touton shaped like the letter D" />
+            </button>
+          </div>
+          <p class="caption">Heidi Windsor-Scott, Toutons, Topsail, NL, 2013.</p>
+          <div class="letter-callouts" aria-label="Highlight letter-shaped toutons">
+            <button type="button" class="letter-btn" data-letter="S" aria-pressed="false">S</button>
+            <button type="button" class="letter-btn" data-letter="D" aria-pressed="false">D</button>
+          </div>
+          <p class="swatch-hint">Tap S or D to find the letter-shaped toutons.</p>
+        </div>
+
+        <div class="prose">
+          <h2 class="section-title">Toutons: A Taste of Dough</h2>
+          <p>
+            Toutons are a traditional Newfoundland comfort food made from bread dough
+            that is fried until golden brown. Often served with butter, molasses, or
+            syrup, they are a familiar breakfast food and a reminder of home cooking.
+          </p>
+          <p>
+            For me, toutons are connected to memories of visiting my grandma. She would
+            make them for me all the time, but what made them special was the little
+            personal touch she added. She would shape one into an S for me and a D for my
+            sister, Dallas. It was such a small gesture, but it made something as simple
+            as fried bread feel special.
+          </p>
+          <p>
+            Now, when I think about toutons, I don’t just think about the food. I think
+            about my grandmother’s kitchen, visiting family, and the memories connected
+            to those moments. It reminds me that recipes are more than a list of
+            ingredients. They carry stories, family traditions, and pieces of our
+            childhood.
+          </p>
+        </div>
+      </section>
+
+      <section class="section-block">
+        <div class="prose">
+          <h2 class="section-title">Mary Brown’s: A Newfoundland Favourite</h2>
+          <p>
+            Not every part of food culture comes from an old family recipe. Some
+            traditions develop through everyday routines and modern businesses. Mary
+            Brown’s Chicken is one example of a Newfoundland business that has become
+            familiar across Canada.
+          </p>
+          <p>
+            The restaurant first opened in St. John’s in 1969 and has since expanded
+            across the country. Its Newfoundland beginnings make it an interesting part
+            of the province’s modern food identity.
+          </p>
+          <p>
+            For many people, Mary Brown’s is more than just a place to grab something to
+            eat. It has become part of everyday life and a familiar taste associated with
+            home. Even something as simple as looking forward to Big Mary Mondays can
+            become a small weekly tradition.
+          </p>
+        </div>
+        <figure class="media-frame">
+          <img
+            src="assets/mary-store-from-pdf.jpg"
+            alt="Mary Brown’s restaurant storefront and signage"
+          />
+          <figcaption class="caption">Mary Brown’s Chicken, “About Us.”</figcaption>
+        </figure>
+      </section>
+
+      <nav class="chapter-nav">
+        <a href="traditions.html">← Keeping Traditions Alive</a>
+        <a href="life-on-the-rock.html">Life on The Rock →</a>
+      </nav>
+    </main>
+
+    <div id="lightbox" class="lightbox" aria-hidden="true" role="dialog" aria-label="Expanded photograph">
+      <button type="button" class="lightbox-close" data-lightbox-close aria-label="Close">×</button>
+      <img src="" alt="" />
+    </div>
+
+    <footer class="site-footer">
+      <span>A Little Piece of Home</span>
+      <a href="contents.html">Contents</a>
+    </footer>
+    <script src="js/main.js" defer></script>
+  </body>
+</html>

@@ -1,0 +1,86 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Introduction — BEST KIND</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Libre+Baskerville:ital,wght@0,400;0,700;1,400&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="css/styles.css" />
+  </head>
+  <body>
+    <header class="site-header">
+      <a class="masthead" href="index.html">BEST KIND</a>
+      <nav class="header-nav" aria-label="Primary">
+        <a href="contents.html">Contents</a>
+        <a href="introduction.html" aria-current="page">Introduction</a>
+        <a href="traditions.html">Traditions</a>
+        <a href="taste-of-home.html">Taste of Home</a>
+        <a href="life-on-the-rock.html">Life on The Rock</a>
+        <a href="colophon.html">Colophon</a>
+      </nav>
+    </header>
+
+    <span class="running-title" aria-hidden="true">A Little Piece of Home</span>
+
+    <main class="split-red">
+      <section class="map-panel" aria-label="Map of Newfoundland and Labrador">
+        <div class="map-figure">
+          <img
+            src="assets/map-from-pdf.jpg"
+            alt="White silhouette map of Labrador and Newfoundland on a red background"
+          />
+          <button
+            type="button"
+            class="map-hotspot map-hotspot--labrador"
+            data-label="Labrador"
+            aria-label="Highlight Labrador"
+          ></button>
+          <button
+            type="button"
+            class="map-hotspot map-hotspot--newfoundland"
+            data-label="Newfoundland"
+            aria-label="Highlight Newfoundland"
+          ></button>
+          <div class="map-label" aria-live="polite"></div>
+        </div>
+        <p class="caption" style="color: rgba(255, 255, 255, 0.85); position: absolute; left: 1.25rem; bottom: 1rem">
+          Map of Newfoundland &amp; Labrador, Wikimedia Commons
+        </p>
+      </section>
+
+      <section class="text-panel">
+        <p class="eyebrow">Introduction</p>
+        <h1 class="sr-only">Introduction</h1>
+        <div class="prose">
+          <p>
+            Newfoundland is more than just a place on the map. It is a collection of
+            traditions, stories, familiar faces, and little things that make it feel
+            like home. From the colourful houses and coastal landscapes to kitchen
+            parties, family recipes, and the unique expressions passed down through
+            generations, Newfoundland has a culture unlike anywhere else.
+          </p>
+          <p>
+            <em>Best Kind</em> is a personal exploration of Newfoundland’s culture and
+            identity, looking at the traditions, foods, and everyday objects that help
+            keep its history alive. Through photographs, memories, and stories, this
+            magazine celebrates what makes Newfoundland special and explores how its
+            culture continues to be shared, remembered, and passed on, even far from
+            home. Whether you grew up on the Rock or are discovering it for the first
+            time, there is a little piece of Newfoundland for everyone.
+          </p>
+        </div>
+        <nav class="chapter-nav">
+          <a href="contents.html">← Contents</a>
+          <a href="traditions.html">Keeping Traditions Alive →</a>
+        </nav>
+      </section>
+    </main>
+
+    <script src="js/main.js" defer></script>
+  </body>
+</html>
