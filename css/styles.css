@@ -433,19 +433,6 @@ button {
   z-index: 0;
 }
 
-.cover__mask {
-  position: absolute;
-  inset: 0;
-  z-index: 1;
-  pointer-events: none;
-  background: var(--white);
-  transition: opacity 0.45s var(--ease);
-}
-
-.cover.is-open .cover__mask {
-  opacity: 0;
-}
-
 .cover__logo {
   grid-column: 1 / 4;
   grid-row: 1 / 3;
@@ -453,6 +440,7 @@ button {
   width: 100%;
   height: auto;
   align-self: start;
+  mix-blend-mode: normal;
   transition: filter 0.45s var(--ease);
 }
 
@@ -504,11 +492,14 @@ button {
 }
 
 .cover__window {
-  z-index: 2;
+  z-index: 1;
+  position: relative;
   background: transparent;
+  /* punch photo through white page */
   box-shadow: 0 0 0 100vmax var(--white);
   opacity: 0;
   transition: opacity 0.35s var(--ease), box-shadow 0.45s var(--ease);
+  clip-path: inset(0);
 }
 
 .cover__window.is-in {
@@ -516,7 +507,7 @@ button {
 }
 
 .cover.is-open .cover__window {
-  box-shadow: 0 0 0 0 transparent;
+  box-shadow: none;
 }
 
 .cover__window:nth-child(1) {
