@@ -1,80 +1,47 @@
 <!DOCTYPE html>
 <html lang="en">
-  <head>
-    <meta charset="UTF-8" />
-    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <meta name="robots" content="noindex" />
-    <title>Best Kind — A Little Piece of Home</title>
-    <meta
-      name="description"
-      content="An archive of Newfoundland & Labrador's culture. Vol. 1 / 2026, by Summer Scott."
-    />
-    <meta property="og:title" content="Best Kind — A Little Piece of Home" />
-    <meta property="og:image" content="assets/og-cover.jpg" />
-    <link rel="stylesheet" href="css/styles.css" />
-  </head>
-  <body data-next="contents.html">
-    <button type="button" class="pages-btn" aria-expanded="false" aria-controls="pages-strip">1</button>
-    <div id="pages-strip" class="pages-strip" role="dialog" aria-label="Pages">
-      <div class="pages-strip__head">
-        <a href="index.html"><img class="pages-strip__logo" src="assets/logo-best-kind.png" alt="Best Kind" /></a>
-        <button type="button" class="pages-strip__close" data-close-strip aria-label="Close">×</button>
-      </div>
-      <div class="pages-strip__track">
-        <a class="pages-strip__item is-current" href="index.html" data-pages="1"><img src="assets/thumbs/spread-01.jpg" alt="" /><span class="pages-strip__label">Cover</span></a>
-        <a class="pages-strip__item" href="contents.html" data-pages="2–3"><img src="assets/thumbs/spread-02.jpg" alt="" /><span class="pages-strip__label">Contents</span></a>
-        <a class="pages-strip__item" href="introduction.html" data-pages="4–5"><img src="assets/thumbs/spread-03.jpg" alt="" /><span class="pages-strip__label">Introduction</span></a>
-        <a class="pages-strip__item" href="traditions.html#p6" data-pages="6–7"><img src="assets/thumbs/spread-04.jpg" alt="" /><span class="pages-strip__label">Traditions</span></a>
-        <a class="pages-strip__item" href="traditions.html#p8" data-pages="8–9"><img src="assets/thumbs/spread-05.jpg" alt="" /><span class="pages-strip__label">Screech-In</span></a>
-        <a class="pages-strip__item" href="traditions.html#p10" data-pages="10–11"><img src="assets/thumbs/spread-06.jpg" alt="" /><span class="pages-strip__label">Kitchen Parties</span></a>
-        <a class="pages-strip__item" href="taste-of-home.html#p12" data-pages="12–13"><img src="assets/thumbs/spread-07.jpg" alt="" /><span class="pages-strip__label">Toutons</span></a>
-        <a class="pages-strip__item" href="taste-of-home.html#p14" data-pages="14–15"><img src="assets/thumbs/spread-08.jpg" alt="" /><span class="pages-strip__label">Mary Brown’s</span></a>
-        <a class="pages-strip__item" href="life-on-the-rock.html#p16" data-pages="16–17"><img src="assets/thumbs/spread-09.jpg" alt="" /><span class="pages-strip__label">Life on The Rock</span></a>
-        <a class="pages-strip__item" href="life-on-the-rock.html#p18" data-pages="18–19"><img src="assets/thumbs/spread-10.jpg" alt="" /><span class="pages-strip__label">Jellybean Row</span></a>
-        <a class="pages-strip__item" href="life-on-the-rock.html#p20" data-pages="20–21"><img src="assets/thumbs/spread-11.jpg" alt="" /><span class="pages-strip__label">Language</span></a>
-        <a class="pages-strip__item" href="colophon.html" data-pages="22–23"><img src="assets/thumbs/spread-12.jpg" alt="" /><span class="pages-strip__label">Colophon</span></a>
-        <a class="pages-strip__item" href="colophon.html#p24" data-pages="24"><img src="assets/thumbs/spread-13.jpg" alt="" /><span class="pages-strip__label">Back</span></a>
-      </div>
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1" />
+<title>Best Kind — A Little Piece of Home</title>
+<meta name="claude:search" content="The web edition of Best Kind, a student magazine about Newfoundland and Labrador culture: traditions, food, places and local sayings. Readers move through chapters with photos seen through grid windows, lift-the-flap phrase cards, a clickable map and a Jellybean Row colour palette. Red, black and white editorial design with typewriter titles." />
+<meta name="description" content="An archive of Newfoundland &amp; Labrador’s culture. Vol. 1 / 2026, by Summer Scott." />
+<meta name="robots" content="noindex" />
+<meta property="og:title" content="Best Kind — A Little Piece of Home" />
+<meta property="og:description" content="An archive of Newfoundland &amp; Labrador’s culture. Vol. 1 / 2026, by Summer Scott." />
+<meta property="og:image" content="assets/share-cover.jpg" />
+<link rel="icon" href="data:image/svg+xml,%3Csvg%20xmlns%3D%22http%3A//www.w3.org/2000/svg%22%20viewBox%3D%22182.0%20283.5%2032%2045%22%3E%3Crect%20x%3D%22182.0%22%20y%3D%22283.5%22%20width%3D%2232%22%20height%3D%2245%22%20fill%3D%22%23000%22/%3E%3Cpath%20d%3D%22M192%20291.4C192%20288.1%20194.7%20285.4%20198%20285.4C201.3%20285.4%20204%20288.1%20204%20291.4C204%20294.7%20201.3%20297.4%20198%20297.4C194.7%20297.4%20192%20294.7%20192%20291.4%22%20fill%3D%22%23fff%22/%3E%3Cpath%20d%3D%22M200.3%20323.6L192.1%20298.4L192%20298.4L192%20326.6L204%20326.6L204%20298.4L204%20298.4L200.3%20323.6%22%20fill%3D%22%23fff%22/%3E%3C/svg%3E" />
+<!-- Adobe Fonts: paste your web project's embed link here (Baskerville, ITC American Typewriter). -->
+<link rel="preconnect" href="https://fonts.googleapis.com" />
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Libre+Baskerville:ital,wght@0,400;0,700;1,400&amp;display=swap" />
+<link rel="stylesheet" href="css/styles.css" />
+</head>
+<body class="is-cover">
+<main class="cover">
+  <div class="cover__left">
+    <h1 class="cover__logo"><span class="sr-only">Best Kind</span><svg class="" viewBox="36.0 87.4 239.6 118.8" aria-hidden="true" focusable="false"><path d="M36 87.9L48.3 87.9C56.4 87.9 61.5 91.3 61.5 97.5C61.5 100.8 59.5 103.3 56.5 105C60.5 106.7 63 109.5 63 113.1C63 119.3 57.5 123.3 49.1 123.3L36 123.3L36 87.9M52.4 98.5C52.4 96.8 51 95.7 48.5 95.7L45 95.7L45 101.3L48.5 101.3C50.9 101.3 52.4 100.2 52.4 98.5M54 112.3C54 110.3 52.3 109.1 49.3 109.1L45 109.1L45 115.5L49.3 115.5C52.3 115.5 54 114.3 54 112.3" fill="currentColor"/><path d="M68.5 87.9L91.7 87.9L91.7 96.1L77.8 96.1L77.8 101.3L90.1 101.3L90.1 109.5L77.8 109.5L77.8 115.1L91.7 115.1L91.7 123.3L68.5 123.3L68.5 87.9" fill="currentColor"/><path d="M113.8 102C121.4 104.6 124.2 107.4 124.2 112.7C124.2 119 118.5 123.8 111 123.8C105.8 123.8 100.8 121.9 97.2 118.5L102.1 112.3C104.7 114.7 107.7 115.9 111 115.9C113.5 115.9 115 114.8 115 113.1C115 111.7 113.8 110.9 108.5 109.2C100.9 106.6 98.2 103.7 98.2 98.2C98.2 92.1 103.6 87.4 110.7 87.4C115.1 87.4 119.6 89.2 122.9 92.4L117.7 98.5C115.3 96.3 113.2 95.4 110.8 95.4C108.6 95.4 107.3 96.3 107.3 97.8C107.3 99.3 108.7 100.3 113.8 102" fill="currentColor"/><path d="M136.7 96.1L126.7 96.1L126.7 87.9L155.9 87.9L155.9 96.1L146 96.1L146 123.3L136.7 123.3L136.7 96.1" fill="currentColor"/><path d="M36 135.5L54.6 135.5L54.6 161.9C60 161.8 62.5 160.2 65.6 155L77.2 135.5L97.2 135.5L85.5 154.8C82.2 160.3 79.2 164.7 76.2 168.2L99.5 206.2L78.1 206.2L61.2 177.7C59 178.2 56.7 178.4 54.6 178.4L54.6 206.2L36 206.2L36 135.5" fill="currentColor"/><path d="M154.3 165L154.3 206.2L136.7 206.2L136.7 135.5L154.5 135.5L180.7 176.7L180.7 135.5L198.3 135.5L198.3 206.2L180.5 206.2L154.3 165" fill="currentColor"/><path d="M212.7 135.5L235.1 135.5C260.6 135.5 275.6 148.6 275.6 170.9C275.6 193.1 260.6 206.2 235.1 206.2L212.7 206.2L212.7 135.5M256.5 170.9C256.5 158.7 249.5 152.4 235.7 152.4L231.3 152.4L231.3 189.3L235.7 189.3C249.4 189.3 256.5 183 256.5 170.9" fill="currentColor"/><path d="M104.4 145.8C104.4 140.1 109.1 135.5 114.8 135.5C120.4 135.5 125.1 140.1 125.1 145.8C125.1 151.4 120.4 156.2 114.8 156.2C109.1 156.2 104.4 151.4 104.4 145.8" fill="currentColor"/><path d="M118.8 201.1L104.5 157.7L104.4 157.7L104.4 206.2L125.1 206.2L125.1 157.7L125.1 157.7L118.8 201.1" fill="currentColor"/></svg></h1>
+    <div class="cover__meta">
+      <a class="cover__open" href="contents.html">Open contents</a>
     </div>
-
-    <main>
-      <div class="cover-wrap" data-pages="1" id="p1">
-        <div class="cover">
-          <img class="cover__photo" src="assets/cover-signal-hill.jpg" alt="Cabot Tower on Signal Hill, St. John’s" />
-          <div class="cover__window" aria-hidden="true"></div>
-          <div class="cover__window" aria-hidden="true"></div>
-          <div class="cover__window" aria-hidden="true"></div>
-          <div class="cover__window" aria-hidden="true"></div>
-          <div class="cover__window" aria-hidden="true"></div>
-          <div class="cover__window" aria-hidden="true"></div>
-          <div class="cover__window" aria-hidden="true"></div>
-          <div class="cover__window" aria-hidden="true"></div>
-          <div class="cover__window" aria-hidden="true"></div>
-          <div class="cover__window" aria-hidden="true"></div>
-          <img class="cover__logo" src="assets/logo-best-kind.png" alt="Best Kind" />
-          <p class="cover__tagline">
-            <span class="sr-only">A Little Piece of Home. An Archive of Newfoundland &amp; Labrador’s Culture.</span>
-            <span aria-hidden="true" class="sm">An Archive of</span>
-            <span aria-hidden="true" class="lg">A Little</span>
-            <span aria-hidden="true" class="sm">Newfoundland</span>
-            <span aria-hidden="true" class="lg">Piece of</span>
-            <span aria-hidden="true" class="sm">&amp; Labrador’s</span>
-            <span aria-hidden="true" class="lg">Home.</span>
-            <span aria-hidden="true" class="sm">Culture.</span>
-          </p>
-          <p class="cover__meta">Vol. 1 / 2026<br />Summer Scott</p>
-        </div>
-        <a class="cover-down" href="contents.html" aria-label="Continue to contents">↓</a>
-      </div>
-    </main>
-
-    <div id="viewer" class="viewer" aria-hidden="true" role="dialog" aria-label="Photograph">
-      <button type="button" class="viewer__close" data-viewer-close aria-label="Close">×</button>
-      <button type="button" class="viewer__nav viewer__nav--prev" data-viewer-prev aria-label="Previous">‹</button>
-      <button type="button" class="viewer__nav viewer__nav--next" data-viewer-next aria-label="Next">›</button>
-      <img src="" alt="" />
-      <p class="viewer__caption"></p>
+    <div class="cover__tag">
+    <div class="tagline">
+      <p class="tagline__big"><span>A Little</span> <span>Piece of</span> <span>Home.</span></p>
+      <p class="tagline__small"><span>An Archive of</span> <span>Newfoundland</span> <span>&amp; Labrador’s</span> <span>Culture.</span></p>
     </div>
-    <script src="js/main.js" defer></script>
-  </body>
+    </div>
+  </div>
+  <figure class="cover__right">
+    <div class="win " data-stagger="80" style="--c:4;--r:5;--ar:1350/1800"><button type="button" class="win__open" data-full="assets/cover-signal-hill.jpg" data-alt="Cabot Tower on Signal Hill above a grassy, rocky slope" aria-label="Open the whole photo: Cabot Tower on Signal Hill above a grassy, rocky slope"></button><span class="win__cell" data-photo style="grid-area:1/4;background-image:url(assets/cover-signal-hill.jpg);background-position:100% 0%"></span><span class="win__cell" data-photo style="grid-area:2/3;background-image:url(assets/cover-signal-hill.jpg);background-position:66.67% 25%"></span><span class="win__cell" data-photo style="grid-area:2/4;background-image:url(assets/cover-signal-hill.jpg);background-position:100% 25%"></span><span class="win__cell" data-photo style="grid-area:3/2;background-image:url(assets/cover-signal-hill.jpg);background-position:33.33% 50%"></span><span class="win__cell" data-photo style="grid-area:3/3;background-image:url(assets/cover-signal-hill.jpg);background-position:66.67% 50%"></span><span class="win__cell" data-photo style="grid-area:4/1;background-image:url(assets/cover-signal-hill.jpg);background-position:0% 75%"></span><span class="win__cell" data-photo style="grid-area:4/2;background-image:url(assets/cover-signal-hill.jpg);background-position:33.33% 75%"></span><span class="win__cell" data-photo style="grid-area:4/3;background-image:url(assets/cover-signal-hill.jpg);background-position:66.67% 75%"></span><span class="win__cell" data-photo style="grid-area:5/1;background-image:url(assets/cover-signal-hill.jpg);background-position:0% 100%"></span><span class="win__cell" data-photo style="grid-area:5/2;background-image:url(assets/cover-signal-hill.jpg);background-position:33.33% 100%"></span></div>
+  </figure>
+</main>
+<dialog id="viewer" class="viewer" aria-label="Photograph">
+  <button type="button" class="viewer__btn viewer__close" aria-label="Close">&times;</button>
+  <button type="button" class="viewer__btn viewer__prev" aria-label="Previous photo" hidden>&lsaquo;</button>
+  <button type="button" class="viewer__btn viewer__next" aria-label="Next photo" hidden>&rsaquo;</button>
+  <img src="" alt="" />
+  <p class="viewer__cap"></p>
+</dialog>
+<script src="js/main.js" defer></script>
+</body>
 </html>
